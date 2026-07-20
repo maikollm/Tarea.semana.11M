@@ -1,0 +1,9 @@
+Diseño de la interfaz de usuario básica:
+
+La interfaz contará con una sección principal donde se ubica un formulario para crear causas comunitarias, el cual incluye campos para título, descripción y fecha. 
+
+Además, dispondrá de una vista en lista de causas disponibles para que los ciudadanos puedan consultar los proyectos activos. 
+
+Cada tarjeta de causa incorporará un botón para brindar apoyo y un contador dinámico que refleje la cantidad total de respaldos recibidos. 
+
+El diseño se mantendrá claro, intuitivo y responsivo, garantizando en todo momento que no se muestre información privada de los usuarios ni credenciales del sistema.

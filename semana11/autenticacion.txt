@@ -1,0 +1,3 @@
+Explicación de autenticación y seguridad en la plataforma:
+
+El proceso de login permite verificar e identificar la identidad de un usuario antes de otorgarle acceso a funcionalidades específicas del sistema. Es fundamental proteger ciertas rutas backend y vistas porque gestionan información confidencial, paneles administrativos o registros de auditoría que no deben estar abiertos al público general. Bajo ningún concepto deben exponerse en la interfaz ni en las respuestas de la API datos sensibles como contraseñas, documentos de identidad, números telefónicos, direcciones residenciales, claves de API, tokens de autenticación ni datos privados de los miembros de la comunidad.
